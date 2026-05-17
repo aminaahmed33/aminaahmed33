@@ -11,7 +11,8 @@ My portfolio demonstrates practical, production-style implementations using Terr
 ## Featured Projects
 
 ### 1. CI/CD Network Automation with Ansible (GitLab)
-🔗 https://gitlab.com/aminaibrahim33-group1/netinfra-as-code-automated-syslog-deployment-and-validation-with-ansible
+🔗 https://gitlab.com/aminaibrahim33-group1/netinfra-as-code-automated-syslog-deployment-and-validation-with-ansible/-/tree/master?ref_type=heads
+
 
 End-to-end Infrastructure as Code project implementing automated syslog configuration and validation using Ansible, integrated with a CI/CD pipeline.
 
